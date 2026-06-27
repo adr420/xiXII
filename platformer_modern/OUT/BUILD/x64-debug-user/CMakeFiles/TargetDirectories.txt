@@ -1,0 +1,5 @@
+D:/code/temp_/platformer_test/out/build/x64-debug-user/CMakeFiles/edit_cache.dir
+D:/code/temp_/platformer_test/out/build/x64-debug-user/CMakeFiles/rebuild_cache.dir
+D:/code/temp_/platformer_test/out/build/x64-debug-user/platformer_test/CMakeFiles/platformer_test.dir
+D:/code/temp_/platformer_test/out/build/x64-debug-user/platformer_test/CMakeFiles/edit_cache.dir
+D:/code/temp_/platformer_test/out/build/x64-debug-user/platformer_test/CMakeFiles/rebuild_cache.dir

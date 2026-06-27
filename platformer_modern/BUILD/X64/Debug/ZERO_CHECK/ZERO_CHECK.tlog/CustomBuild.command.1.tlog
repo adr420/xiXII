@@ -1,0 +1,10 @@
+^D:\CODE\TEMP_\PLATFORMER_TEST\BUILD\CMAKEFILES\870D479F006ECBDD1E128E31586C0E66\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/code/temp_/platformer_test -BD:/code/temp_/platformer_test/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/code/temp_/platformer_test/build/platformer_test.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

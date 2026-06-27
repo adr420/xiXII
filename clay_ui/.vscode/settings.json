@@ -1,0 +1,19 @@
+{
+    "files.associations": {
+        "*.embeddedhtml": "html",
+        "clay.h": "c",
+        "sdl_ttf.h": "c",
+        "sdl.h": "c",
+        "stdlib.h": "c",
+        "sdl_image.h": "c",
+        "stdio.h": "c",
+        "stdarg.h": "c",
+        "array": "c",
+        "compare": "c",
+        "functional": "c",
+        "tuple": "c",
+        "type_traits": "c",
+        "utility": "c",
+        "stdbool.h": "c"
+    }
+}

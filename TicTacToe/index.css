@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: 0.5s all;
+  user-select: none;
+}
+
+:root {
+  --xColor: #b82121;
+  --oColor: lightblue;
+  --themeColor: #070;
+}
+
+body {
+  background: #282828;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.topBar {
+  background: #3f3f3f;
+  padding: 1.5vh 0;
+  color: var(--themeColor);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 0px #9f9f9f inset;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  width: 100vw;
+  min-height: 60vh;
+  padding: 5vh 5vw;
+  position: absolute;
+  top: 25vh;
+}
+
+#state {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.cell {
+  font-family: monospace;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+}
+
+.cell:nth-child(2),
+.cell:nth-child(5),
+.cell:nth-child(8) {
+  border-left: 3px solid var(--themeColor);
+  border-right: 3px solid var(--themeColor);
+}
+
+.cell:nth-child(4),
+.cell:nth-child(5),
+.cell:nth-child(6) {
+  border-top: 3px solid var(--themeColor);
+  border-bottom: 3px solid var(--themeColor);
+}

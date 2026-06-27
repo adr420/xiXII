@@ -1,0 +1,63 @@
+src/engine/physics/physics.c: In function 'sweep_static_bodies':
+src/engine/physics/physics.c:167:22: warning: unused variable 'static_body' [-Wunused-variable]
+  167 |         Static_Body *static_body = physics_static_body_get(i);
+      |                      ^~~~~~~~~~~
+src/engine/render/render.c:32:15: warning: 'projection' defined but not used [-Wunused-variable]
+   32 | static mat4x4 projection;
+      |               ^~~~~~~~~~
+src/engine/render/render_init.c: In function 'render_init_quads':
+src/engine/render/render_init.c:44:29: warning: unused parameter 'vao' [-Wunused-parameter]
+   44 | void render_init_quads(u32 *vao, u32 *vbo, u32 *ebo)
+      |                        ~~~~~^~~
+src/engine/render/render_init.c:44:39: warning: unused parameter 'vbo' [-Wunused-parameter]
+   44 | void render_init_quads(u32 *vao, u32 *vbo, u32 *ebo)
+      |                                  ~~~~~^~~
+src/engine/render/render_init.c:44:49: warning: unused parameter 'ebo' [-Wunused-parameter]
+   44 | void render_init_quads(u32 *vao, u32 *vbo, u32 *ebo)
+      |                                            ~~~~~^~~
+src/main.c: In function 'player_on_hit':
+src/main.c:69:26: warning: unused parameter 'self' [-Wunused-parameter]
+   69 | void player_on_hit(Body *self, Body *other, Hit hit)
+      |                    ~~~~~~^~~~
+src/main.c:69:49: warning: unused parameter 'hit' [-Wunused-parameter]
+   69 | void player_on_hit(Body *self, Body *other, Hit hit)
+      |                                             ~~~~^~~
+src/main.c: In function 'player_on_hit_static':
+src/main.c:78:33: warning: unused parameter 'self' [-Wunused-parameter]
+   78 | void player_on_hit_static(Body *self, Static_Body *other, Hit hit)
+      |                           ~~~~~~^~~~
+src/main.c:78:52: warning: unused parameter 'other' [-Wunused-parameter]
+   78 | void player_on_hit_static(Body *self, Static_Body *other, Hit hit)
+      |                                       ~~~~~~~~~~~~~^~~~~
+src/main.c: In function 'enemy_small_on_hit_static':
+src/main.c:86:57: warning: unused parameter 'other' [-Wunused-parameter]
+   86 | void enemy_small_on_hit_static(Body *self, Static_Body *other, Hit hit)
+      |                                            ~~~~~~~~~~~~~^~~~~
+src/main.c: In function 'enemy_large_on_hit_static':
+src/main.c:99:57: warning: unused parameter 'other' [-Wunused-parameter]
+   99 | void enemy_large_on_hit_static(Body *self, Static_Body *other, Hit hit)
+      |                                            ~~~~~~~~~~~~~^~~~~
+src/main.c: In function 'fire_on_hit':
+src/main.c:112:24: warning: unused parameter 'self' [-Wunused-parameter]
+  112 | void fire_on_hit(Body *self, Body *other, Hit hit)
+      |                  ~~~~~~^~~~
+src/main.c: In function 'SDL_main':
+src/main.c:186:11: warning: unused variable 'anim_fire_id' [-Wunused-variable]
+  186 |     usize anim_fire_id = animation_create(adef_fire_id, true);
+      |           ^~~~~~~~~~~~
+src/main.c:176:11: warning: unused variable 'body_player' [-Wunused-variable]
+  176 |     Body *body_player = physics_body_get(player->body_id, __FILE__, __LINE__);
+      |           ^~~~~~~~~~~
+src/main.c:131:14: warning: unused parameter 'ac' [-Wunused-parameter]
+  131 | int main(int ac, char *av[])
+      |          ~~~~^~
+src/main.c:131:24: warning: unused parameter 'av' [-Wunused-parameter]
+  131 | int main(int ac, char *av[])
+      |                  ~~~~~~^~~~
+src/main.c: At top level:
+src/main.c:25:18: warning: 'HEALTH_ENEMY_SMALL' defined but not used [-Wunused-const-variable=]
+   25 | static const f32 HEALTH_ENEMY_SMALL = 3;
+      |                  ^~~~~~~~~~~~~~~~~~
+src/main.c:24:18: warning: 'HEALTH_ENEMY_LARGE' defined but not used [-Wunused-const-variable=]
+   24 | static const f32 HEALTH_ENEMY_LARGE = 7;
+      |                  ^~~~~~~~~~~~~~~~~~

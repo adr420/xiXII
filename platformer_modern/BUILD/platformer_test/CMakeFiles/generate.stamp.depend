@@ -1,0 +1,13 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.1/Modules/FeatureSummary.cmake
+D:/code/temp_/platformer_test/platformer_test/CMakeLists.txt
+D:/lib/SDL3/cmake/SDL3Config.cmake
+D:/lib/SDL3/cmake/SDL3ConfigVersion.cmake
+D:/lib/SDL3/cmake/sdlcpu.cmake
+D:/lib/SDL3_image/cmake/SDL3_imageConfig.cmake
+D:/lib/SDL3_image/cmake/SDL3_imageConfigVersion.cmake
+D:/lib/SDL3_image/cmake/sdlcpu.cmake
+D:/lib/SDL3_mixer/cmake/SDL3_mixer-shared-targets-release.cmake
+D:/lib/SDL3_mixer/cmake/SDL3_mixer-shared-targets.cmake
+D:/lib/SDL3_mixer/cmake/SDL3_mixerConfig.cmake
+D:/lib/SDL3_mixer/cmake/SDL3_mixerConfigVersion.cmake

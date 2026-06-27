@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/code/temp_/platformer_test/build/cmake_install.cmake",
+		"D:/code/temp_/platformer_test/build/platformer_test/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

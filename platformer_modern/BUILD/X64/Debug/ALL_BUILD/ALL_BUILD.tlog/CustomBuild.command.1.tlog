@@ -1,0 +1,10 @@
+^D:\CODE\TEMP_\PLATFORMER_TEST\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/code/temp_/platformer_test -BD:/code/temp_/platformer_test/build --check-stamp-file D:/code/temp_/platformer_test/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

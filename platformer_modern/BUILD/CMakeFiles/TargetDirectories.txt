@@ -1,0 +1,3 @@
+D:/code/temp_/platformer_test/build/CMakeFiles/ALL_BUILD.dir
+D:/code/temp_/platformer_test/build/CMakeFiles/ZERO_CHECK.dir
+D:/code/temp_/platformer_test/build/platformer_test/CMakeFiles/platformer_test.dir
